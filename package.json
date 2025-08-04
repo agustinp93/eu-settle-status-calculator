@@ -1,0 +1,12 @@
+{
+  "name": "eu-settle-status-calculator",
+  "version": "1.0.0",
+  "description": "Not Legal Advice - A Node.js tool to help verify settled status eligibility under the EU Settlement Scheme based on travel history.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "Agustin Paramio",
+  "license": "MIT"
+}
